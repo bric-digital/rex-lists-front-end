@@ -1,5 +1,7 @@
 # rex-lists-front-end
 
+Current release: `v0.1.0`. Versions follow rex-core's rule: [RELEASING.md](https://github.com/bric-digital/rex-core/blob/main/RELEASING.md).
+
 This repository provides a **REX extension UI + service-worker helper** for **viewing and editing "lists"** that live in REX's IndexedDB-backed list store (implemented in `@bric/rex-lists`).
 
 ## Configuration
